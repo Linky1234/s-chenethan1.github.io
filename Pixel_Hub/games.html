@@ -293,6 +293,13 @@
         <button class="btn-primary play-btn" data-game="minesweeper">Play</button>
       </article>
 
+      <article class="card game-card" data-category="classic" id="poker">
+        <h3>🃏 Pixel Poker</h3>
+        <p>Compare two card hands and identify the higher ranking.</p>
+        <p class="score">High score: <span data-game="poker" class="high-score">0</span></p>
+        <button class="btn-primary play-btn" data-game="poker">Play</button>
+      </article>
+
     </section>
 
 
@@ -346,7 +353,7 @@
         >
           <p class="game-log-entry">
             Choose Flappy Bird-style, Snake, Dino,
-            Pong, 2048, Breakout, or Minesweeper to begin.
+            Pong, 2048, Breakout, Minesweeper, or Pixel Poker to begin.
           </p>
         </div>
 
@@ -478,7 +485,8 @@
       pong: "pong",
       "2048": "game-2048",
       breakout: "breakout",
-      minesweeper: "minesweeper"
+      minesweeper: "minesweeper",
+      poker: "poker"
     };
 
     const gameHelpLabels = {
@@ -488,7 +496,8 @@
       pong: "Pong",
       "2048": "2048",
       breakout: "Breakout",
-      minesweeper: "Minesweeper"
+      minesweeper: "Minesweeper",
+      poker: "Pixel Poker"
     };
 
     const gameLog =
@@ -1030,7 +1039,7 @@
       "17px system-ui";
 
     ctx.fillText(
-      "Flappy • Snake • Dino • Pong • 2048 • Breakout • Minesweeper",
+      "Flappy • Snake • Dino • Pong • 2048 • Breakout • Minesweeper • Poker",
       canvas.width / 2,
       canvas.height / 2 + 42
     );
@@ -1313,6 +1322,10 @@
         "Minesweeper",
         ["Minesweeper.js", "games/Minesweeper.js", "js/Minesweeper.js"],
         "minesweeper"
+      );
+
+      await loadGameScript(
+        "Poker", ["Poker.js", "games/Poker.js", "js/Poker.js"], "poker"
       );
 
       console.log(
