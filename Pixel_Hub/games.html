@@ -300,6 +300,11 @@
         <button class="btn-primary play-btn" data-game="poker">Play</button>
       </article>
 
+    <article class="card game-card" data-category="classic" id="colorblock">
+        <h3>🟪 ColorBlock</h3><p>Match colorful blocks, create combos, and complete levels.</p>
+        <p class="score">High score: <span data-game="colorblock" class="high-score">0</span></p>
+        <button class="btn-primary play-btn" data-game="colorblock">Play</button>
+      </article>
     </section>
 
 
@@ -353,7 +358,7 @@
         >
           <p class="game-log-entry">
             Choose Flappy Bird-style, Snake, Dino,
-            Pong, 2048, Breakout, Minesweeper, or Pixel Poker to begin.
+            Pong, 2048, Breakout, Minesweeper, Pixel Poker, or ColorBlock to begin.
           </p>
         </div>
 
@@ -486,7 +491,8 @@
       "2048": "game-2048",
       breakout: "breakout",
       minesweeper: "minesweeper",
-      poker: "poker"
+      poker: "poker",
+      colorblock: "colorblock"
     };
 
     const gameHelpLabels = {
@@ -497,7 +503,8 @@
       "2048": "2048",
       breakout: "Breakout",
       minesweeper: "Minesweeper",
-      poker: "Pixel Poker"
+      poker: "Pixel Poker",
+      colorblock: "ColorBlock"
     };
 
     const gameLog =
@@ -1039,7 +1046,7 @@
       "17px system-ui";
 
     ctx.fillText(
-      "Flappy • Snake • Dino • Pong • 2048 • Breakout • Minesweeper • Poker",
+      "Flappy • Snake • Dino • Pong • 2048 • Breakout • Minesweeper • Poker • ColorBlock",
       canvas.width / 2,
       canvas.height / 2 + 42
     );
@@ -1176,7 +1183,8 @@
 
           "game-files/Snake.js",
           "game-files/Snake(1).js"
-        ]
+        ],
+        "snake"
       );
 
 
@@ -1205,7 +1213,8 @@
 
           "game-files/T-rex.js",
           "game-files/T-Rex.js"
-        ]
+        ],
+        "dino"
       );
 
 
@@ -1232,7 +1241,8 @@
 
           "game-files/FlappyBird.js",
           "game-files/FlappyBird(1).js"
-        ]
+        ],
+        "flappy"
       );
 
 
@@ -1259,7 +1269,8 @@
 
           "game-files/Pong.js",
           "game-files/Pong(1).js"
-        ]
+        ],
+        "pong"
       );
 
 
@@ -1284,7 +1295,8 @@
 
           "game-files/2048.js",
           "game-files/2048(1).js"
-        ]
+        ],
+        "2048"
       );
 
 
@@ -1376,6 +1388,19 @@
         ],
 
         "poker"
+      );
+
+      await loadGameScript(
+        "ColorBlock",
+        [
+          "Games/ColorBlock.js",
+          "Games/ColorBlock(2).js",
+          "ColorBlock.js",
+          "ColorBlock(2).js",
+          "games/ColorBlock.js",
+          "js/ColorBlock.js"
+        ],
+        "colorblock"
       );
 
       console.log(
