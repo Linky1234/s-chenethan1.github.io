@@ -299,3 +299,21 @@ body.theme-light .games-controls select {
     font-size: 2rem;
   }
 }
+/* Keep navigation visible while scrolling. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-shrink: 0;
+  background: #111118;
+}
+body.theme-light .site-header {
+  background: var(--bg-light);
+  border-bottom-color: rgba(0, 0, 0, 0.12);
+}
+html { scroll-padding-top: 85px; }
+@media (max-width: 800px) {
+  .site-header { flex-wrap: wrap; gap: 0.5rem; }
+  .nav { flex-wrap: wrap; }
+  html { scroll-padding-top: 160px; }
+}
